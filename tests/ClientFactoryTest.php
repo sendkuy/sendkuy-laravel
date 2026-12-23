@@ -16,6 +16,6 @@ final class ClientFactoryTest extends PHPUnitTestCase
             ->account()
             ->get();
 
-        $this->assertSame('https://app.sendkuy.com/api/v1/account', (string) $http->requests[0]->getUri());
+        $this->assertSame('https://api.sendkuy.com/v1/account', (string) $http->requests[0]->getUri());
     }
 }
